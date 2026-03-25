@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Campus Life | The Digital Chancellor</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;0,900;1,400&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-dim": "#dadad9",
+              "on-background": "#1a1c1c",
+              "on-surface": "#1a1c1c",
+              "background": "#faf9f8",
+              "on-tertiary": "#ffffff",
+              "on-secondary": "#ffffff",
+              "on-surface-variant": "#44474e",
+              "on-tertiary-container": "#b18000",
+              "on-error": "#ffffff",
+              "inverse-surface": "#2f3130",
+              "on-secondary-container": "#54647a",
+              "tertiary-fixed": "#ffdea6",
+              "on-primary-fixed-variant": "#2d476f",
+              "inverse-on-surface": "#f1f0f0",
+              "surface-container": "#eeeeed",
+              "on-error-container": "#93000a",
+              "tertiary": "#120a00",
+              "error-container": "#ffdad6",
+              "primary": "#000a1e",
+              "tertiary-container": "#2e1f00",
+              "outline-variant": "#c4c6cf",
+              "outline": "#74777f",
+              "inverse-primary": "#aec7f6",
+              "surface": "#faf9f8",
+              "surface-variant": "#e3e2e1",
+              "error": "#ba1a1a",
+              "surface-bright": "#faf9f8",
+              "surface-container-lowest": "#ffffff",
+              "tertiary-fixed-dim": "#f7bd48",
+              "primary-fixed-dim": "#aec7f6",
+              "surface-container-low": "#f4f3f2",
+              "on-secondary-fixed": "#0b1c30",
+              "secondary-fixed-dim": "#b7c8e1",
+              "on-tertiary-fixed-variant": "#5d4200",
+              "on-primary-fixed": "#001b3d",
+              "on-primary": "#ffffff",
+              "surface-container-highest": "#e3e2e1",
+              "on-tertiary-fixed": "#271900",
+              "secondary": "#505f76",
+              "on-secondary-fixed-variant": "#38485d",
+              "primary-container": "#002147",
+              "secondary-fixed": "#d3e4fe",
+              "secondary-container": "#d0e1fb",
+              "surface-container-high": "#e9e8e7",
+              "primary-fixed": "#d6e3ff",
+              "on-primary-container": "#708ab5",
+              "surface-tint": "#465f88"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .ink-grain {
+            position: relative;
+        }
+        .ink-grain::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.03;
+            pointer-events: none;
+            z-index: 1;
+        }
+        .bespoke-bevel {
+            border-bottom: 1px solid #f7bd48;
+        }
+        .ambient-shadow {
+            box-shadow: 0 20px 50px -10px rgba(26, 28, 28, 0.06);
+        }
+    </style>
+<link href="assets/css/site.css" rel="stylesheet"/><script defer="True" src="assets/js/site.js"></script></head>
+<body class="bg-surface font-body text-on-surface ink-grain site-body" data-page="campus-life">
+<!-- Top Navigation Bar -->
+
+<header aria-label="Main" class="site-header fixed inset-x-0 top-0 z-50">
+<div class="max-w-[1600px] mx-auto px-5 sm:px-8 md:px-12 lg:px-24 pt-4">
+<div class="site-header-inner flex items-center justify-between gap-4 bg-stone-50/90 dark:bg-slate-950/90 border border-black/5 dark:border-white/10 backdrop-blur-xl shadow-[0_18px_60px_-28px_rgba(15,23,42,0.35)] px-4 sm:px-6 py-4">
+<a class="shrink-0 font-serif text-xl sm:text-2xl font-bold tracking-tight text-blue-950 dark:text-blue-50" href="index.html">The Chancellor</a>
+<nav aria-label="Primary" class="hidden lg:flex items-center justify-center flex-1 gap-4 xl:gap-6">
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="home" href="index.html">Home</a>
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="about" href="about.html">About</a>
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="admissions" href="admissions.html">Admissions</a>
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="programs" href="programs.html">Programs</a>
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="campus-life" href="campus-life.html">Campus Life</a>
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="faculty" href="faculty.html">Faculty</a>
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="events-news" href="events-news.html">News</a>
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="gallery" href="gallery.html">Gallery</a>
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="contact" href="contact.html">Contact</a>
+</nav>
+<div class="hidden lg:flex items-center gap-3 shrink-0">
+<a class="bg-primary text-on-primary px-5 xl:px-7 py-3 font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase border-b border-tertiary-fixed-dim hover:bg-primary-container transition-all duration-300" href="contact.html#inquiry-form">Inquire</a>
+</div>
+<button aria-controls="site-mobile-menu" aria-expanded="false" aria-label="Open menu" class="site-menu-toggle lg:hidden inline-flex items-center justify-center w-11 h-11 border border-outline-variant/60 text-primary hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[28px]">menu</span>
+</button>
+</div>
+</div>
+<div class="site-mobile-menu lg:hidden" hidden="" id="site-mobile-menu">
+<div class="site-mobile-backdrop absolute inset-0 bg-slate-950/45"></div>
+<div class="site-mobile-panel relative mt-24 mx-5 sm:mx-8 md:mx-12 bg-background border border-outline-variant/60 shadow-2xl p-6">
+<div class="flex items-center justify-between gap-4 mb-6">
+<a class="font-serif text-xl font-bold tracking-tight text-primary" href="index.html">The Chancellor</a>
+<button aria-label="Close menu" class="site-menu-close inline-flex items-center justify-center w-10 h-10 border border-outline-variant/60 text-primary" type="button">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</button>
+</div>
+<nav aria-label="Mobile" class="flex flex-col gap-1">
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="home" href="index.html">Home</a>
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="about" href="about.html">About</a>
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="admissions" href="admissions.html">Admissions</a>
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="programs" href="programs.html">Programs</a>
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="campus-life" href="campus-life.html">Campus Life</a>
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="faculty" href="faculty.html">Faculty</a>
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="events-news" href="events-news.html">News</a>
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="gallery" href="gallery.html">Gallery</a>
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="contact" href="contact.html">Contact</a>
+</nav>
+<a class="mt-6 inline-flex items-center justify-center w-full bg-primary text-on-primary px-6 py-3 font-serif text-xs tracking-[0.18em] uppercase border-b border-tertiary-fixed-dim hover:bg-primary-container transition-all duration-300" href="contact.html#inquiry-form">Inquire</a>
+</div>
+</div>
+</header>
+
+<main class="site-main">
+<!-- Hero Section -->
+<section class="relative h-[870px] flex items-center px-12 overflow-hidden bg-primary-container">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-60 grayscale hover:grayscale-0 transition-all duration-1000" data-alt="Modern academic campus courtyard at dusk with students walking, warm interior lights glowing through expansive glass windows of library" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjvJQFlkBptVkPg8Vupo28Jewxgjcf5ARDbnHfz9AhrW_23JfhU5lYJpp7JKJoVU9i-NIl0bFxifZf-ty6oBuH6cv8WbGipV94QvqvNC7JT5W3l0yQbj_eu1NSfmxzonlq66p0XUPEzblGWJ7_Gr9yljhwi6Jiafw0MU9PtWP4CkqQqqHsePB7P_CH9Kgndezs31SIl5dd4hKG5OBlNH2mMU7FY8x2lo3mKRKKqPK8ZE_Itz40uZ9Dh6bDFXoyaHsuRygfvZb57A"/>
+</div>
+<div class="relative z-10 max-w-4xl">
+<p class="text-tertiary-fixed-dim font-label tracking-[0.3em] uppercase mb-6 text-sm">Experience the Extraordinary</p>
+<h1 class="text-white font-headline text-[5rem] leading-[0.95] tracking-tight mb-8">
+                    Life Beyond <br/><span class="italic font-light text-surface-variant">The Lecture.</span>
+</h1>
+<p class="text-on-primary-container max-w-xl text-lg font-light leading-relaxed">
+                    At The Chancellor, growth occurs as much in the common rooms and playing fields as it does in the laboratories. Discover a culture of relentless curiosity and architectural grace.
+                </p>
+</div>
+<div class="absolute bottom-12 right-12 flex items-center gap-4 text-white/50 font-label text-xs uppercase tracking-widest">
+<span>Scroll to explore</span>
+<div class="w-12 h-[1px] bg-white/30"></div>
+</div>
+</section>
+<!-- Clubs and Societies (Bento/Asymmetric Grid) -->
+<section class="py-32 px-12 bg-surface">
+<div class="grid grid-cols-12 gap-8">
+<div class="col-span-12 md:col-span-5 mb-12">
+<h2 class="font-headline text-primary text-[3rem] leading-tight mb-6">Societies &amp; <br/>Curated Circles.</h2>
+<p class="text-secondary text-lg leading-relaxed max-w-md">
+                        A vibrant ecosystem of over 200 student-led organizations designed to challenge perspectives and foster lifelong alliances.
+                    </p>
+</div>
+<div class="col-span-12 md:col-span-7 grid grid-cols-2 gap-8">
+<div class="bg-surface-container-low p-10 flex flex-col justify-between h-[400px]">
+<div>
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-4xl mb-6">menu_book</span>
+<h3 class="font-headline text-2xl mb-4">The Literary Guild</h3>
+<p class="text-secondary font-light">Hosting bi-weekly symposiums on contemporary philosophy and classical prose.</p>
+</div>
+<a class="font-label text-xs uppercase tracking-widest flex items-center gap-2 group" href="gallery.html">
+                            Explore Guild <span class="material-symbols-outlined text-sm group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</a>
+</div>
+<div class="bg-primary-container p-10 flex flex-col justify-between h-[450px] -mt-12">
+<div class="text-white">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-4xl mb-6">code</span>
+<h3 class="font-headline text-2xl mb-4">Neural Nexus</h3>
+<p class="text-on-primary-container font-light">An elite incubator for student-led AI research and disruptive hardware engineering.</p>
+</div>
+<a class="text-tertiary-fixed-dim font-label text-xs uppercase tracking-widest flex items-center gap-2 group" href="gallery.html">
+                            Join Nexus <span class="material-symbols-outlined text-sm group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="col-span-12 grid grid-cols-3 gap-8 mt-8">
+<div class="aspect-square bg-surface-container-highest relative group overflow-hidden">
+<img class="w-full h-full object-cover grayscale transition-transform duration-700 group-hover:scale-105 group-hover:grayscale-0" data-alt="Diverse students collaborating on a design project in a bright modern studio with large architectural drawings on walls" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBESI3cGFtrSqA26iwRotJd_zu-lTxhVGYgxnOMStrn2iUwS1d__8uaZjmdYqsIjXdZMGIWZyk1EGResY1xyDySWfZyYY-GkZmD58kXHBvnEH7YxwmgUooARyH4MGWn2wPlgYuyI13He8h57KoYTpKPUv4GYbVHPSw8DiYB1F7CPLWTVUkMu7_PWS3oELQDoz4AI4H0rMM3SsElZdCaQNYLC3-WTOCFYIUBh-B9Wk0RNj7nsycduDDN_jfwMv_Pl1bjVu9EkJsn9Q"/>
+<div class="absolute bottom-6 left-6 text-white z-10 opacity-0 group-hover:opacity-100 transition-opacity">
+<p class="font-label text-xs uppercase tracking-widest">Creative Arts Collective</p>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<div class="aspect-square bg-surface-container-highest relative group overflow-hidden">
+<img class="w-full h-full object-cover grayscale transition-transform duration-700 group-hover:scale-105 group-hover:grayscale-0" data-alt="Students in professional attire engaged in a high-stakes debate competition in a wood-paneled classical hall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwct4Lbfm-zYHG4eXfviBnlVyCeEVNhsA10gdqkGwQCrN7TEr9B70l4hJy5QEo3qnB8nLl5O7dMqVeN0O4ABiNvPga71Rb-Nrrl1IWpvl5iMaEMn4RuieiRy4b8roFurNToV6AkqYC_RyZ4twXr-tZRNvqg0KHjvY9EnRGglr8wXM0Vdu4BFCfUjAUO0xAVOOXY7v3w7vHC7lpmZVRlZmX7O8ZWPR1FIvNwv0tR8gCancluwp1BXY2IB7-AbP4dTwlbwWsk0aJ_Q"/>
+<div class="absolute bottom-6 left-6 text-white z-10 opacity-0 group-hover:opacity-100 transition-opacity">
+<p class="font-label text-xs uppercase tracking-widest">Debate Union</p>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<div class="aspect-square bg-surface-container-highest relative group overflow-hidden">
+<img class="w-full h-full object-cover grayscale transition-transform duration-700 group-hover:scale-105 group-hover:grayscale-0" data-alt="Dynamic group of students high-fiving in a modern entrepreneurship hub with glass walls and sticky notes on boards" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpBlhpHnHYN2wgfSdr1msbnjVU_T908SmXgNyTDh6tucpA-RB_FHGuNjUAGcYSZGXVm6eLvzerItsjnQfVD0txX3QS7o7FhmzMqOcqHbwPE-Y8IyxUwf2s_NkroDKcSEiO-L0YI7INGwCT7_3tDHlXRYEukyKLJ6PQTjpkUkqdGQ4L2d-qVTD9U2hXT81_ISGumk7lNeFeR1202P2vjhe5YLvZ1Gk1_SOu1CCaMu7jONdJVJwOlYuGwd9_C3FzxYng3wuDw7NbcA"/>
+<div class="absolute bottom-6 left-6 text-white z-10 opacity-0 group-hover:opacity-100 transition-opacity">
+<p class="font-label text-xs uppercase tracking-widest">Venture Society</p>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sports and Fitness -->
+<section class="py-32 bg-surface-container-low px-12">
+<div class="flex flex-col md:flex-row gap-20 items-center">
+<div class="w-full md:w-1/2 relative">
+<div class="absolute -top-12 -left-12 w-64 h-64 bg-tertiary-fixed-dim/10 -z-10"></div>
+<img class="w-full aspect-[4/5] object-cover ambient-shadow grayscale" data-alt="High-contrast action shot of a collegiate rower on a misty lake at dawn with intense concentration and water droplets" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjskyDIfGUY2G62N4ng_EqI4MFfe36weVqKdII5KynWoBOVrAO7V6ZSGwsrslFRxmHzZ3bAOCr7CfDHzKzxWDXKXWwDfqnCt8l71wzWWTsxt9KReXmh1UA52TrDPizY5wtV00r1dol9QhZdA6-sFGVPgAH_i153HGnfJmREKgWcRWbx178r29BpgTUJU3tStoTiDsb8_zuS72NjQ0YEWyyFVbFzX-INOXEfIROAisSXoVNhTv3MSI-uE5UaJD3ifVz3TYgT1ISdQ"/>
+<div class="absolute -bottom-8 -right-8 bg-primary p-8 text-white max-w-xs">
+<h4 class="font-headline text-xl mb-2">Varsity Excellence</h4>
+<p class="text-sm font-light text-on-primary-container">Home to 14 national championships and an elite high-performance center.</p>
+</div>
+</div>
+<div class="w-full md:w-1/2">
+<p class="text-tertiary-fixed-dim font-label tracking-[0.3em] uppercase mb-6 text-sm">Athleticism &amp; Discipline</p>
+<h2 class="font-headline text-primary text-[3.5rem] leading-[1.1] mb-8">Where Form <br/>Meets Performance.</h2>
+<p class="text-secondary text-lg leading-relaxed mb-12 italic border-l-2 border-outline-variant pl-8">
+                        "The strength of the individual is forged in the furnace of the team. Our facilities are designed for the relentless pursuit of physical mastery."
+                    </p>
+<div class="grid grid-cols-2 gap-8">
+<div>
+<p class="font-headline text-3xl text-primary mb-2">92%</p>
+<p class="text-xs uppercase tracking-widest text-secondary">Student Participation</p>
+</div>
+<div>
+<p class="font-headline text-3xl text-primary mb-2">Elite</p>
+<p class="text-xs uppercase tracking-widest text-secondary">Coaching Staff</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Facilities (Gallery) -->
+<section class="py-32 px-12 bg-surface">
+<div class="mb-20 text-center">
+<h2 class="font-headline text-primary text-4xl mb-4">Architectural Integrity.</h2>
+<p class="text-secondary font-light max-w-2xl mx-auto">Our spaces are designed to inspire through clarity, materiality, and the quiet dignity of light.</p>
+</div>
+<div class="grid grid-cols-12 gap-4">
+<div class="col-span-12 md:col-span-8 h-[600px] bg-surface-container overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="Stunning minimalist campus library with floor-to-ceiling glass, white marble desks, and soft ambient morning sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsGcxuTxou_HCcP4KHqX51y9FTolJaXTwHlDZ6fbRByvNxh8LO4AbyAllot-iZDpFQ_KM3I6mnOKrJDvTheQHMM_DxGlhVC6a4s1apvzT_gndNtKMas_QiOQivi31NVlQ6ZWvbRMEJVNWlcov7T04KHftYYKLg8ER4YwrCiP6dpOmVeC8S8ZhkKvRj3x3XNbanfGI2a_p_AN39RVnkb69DlfBXhi_139UPitjWYhkxgzkiqpYA2toBGsLNYU_hrgP50QWd_BlAmQ"/>
+<div class="p-6 bg-white/90 backdrop-blur-md absolute bottom-0 left-0 w-full flex justify-between items-center opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="font-headline text-lg">The Glass Scriptorium</span>
+<span class="font-label text-xs uppercase tracking-widest">24/7 Academic Access</span>
+</div>
+</div>
+<div class="col-span-12 md:col-span-4 flex flex-col gap-4">
+<div class="h-1/2 bg-surface-container overflow-hidden group relative">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="Modern geometric concrete campus architecture building against a deep blue sky with sharp shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9kVMNvB5FbScKomiHDxjlbXt0VwW-Hviq93VHgrBMCFnV970MqmYV6Mn_Jgiyy0Cw3p6ofdT0jpHSXaMXgkdOH54cxpV9FIfLD57fyGFwac69ftfdpg1IOAmEI6OzM1lgW4TzqDQ-i0-c1pxGntstVqX97Fhsif-ouOM4lZF4BjXpxKdGGz3BNneG_5LmC1S5HJ8_MFkVcusr9iNhfAGeU9ttcs2uta5vK5AIY2rZNd0Oz3HyM3iooPfeS5DurFDs4dQrHjS8mA"/>
+</div>
+<div class="h-1/2 bg-surface-container overflow-hidden group relative">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="Interior of a luxury student cafe with dark wood paneling, hanging designer lights, and focused students" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCET59uGAs7orNXoxrie6MUxN9Bf00awGQupYYnPEUVAesa8PW0zOuqBdGJLI_opXyVi5e7z5q7D5WXHunJMDuRpV3JRw-H47nhwg8cvb_nwLxXX61lGGaYmVdO9MOp-ELydNffGzIQBiW-kc-Wl0WSPveAhT4yey4nqOG44aGw4HJ-qvHyupZHPjFBjJFVwHlsWjQccwStfsy4jNikvAOKr5eBmOijjgocUf7Fw2RQ3dY_m0usDKUqVrmyaIwYS3Xu4RqJEuDKPg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Student Support -->
+<section class="py-32 bg-primary px-12 text-white">
+<div class="max-w-6xl mx-auto">
+<div class="grid grid-cols-12 gap-16">
+<div class="col-span-12 md:col-span-4">
+<h2 class="font-headline text-[3rem] leading-tight text-tertiary-fixed-dim">The Pillars of <br/>Well-being.</h2>
+<div class="w-16 h-1 bg-tertiary-fixed-dim mt-8"></div>
+</div>
+<div class="col-span-12 md:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="border-b border-white/10 pb-8">
+<h4 class="font-headline text-xl mb-4 text-white">Mental Resilience</h4>
+<p class="text-on-primary-container font-light leading-relaxed">Confidential, one-on-one sessions with our resident cognitive specialists and wellbeing mentors.</p>
+</div>
+<div class="border-b border-white/10 pb-8">
+<h4 class="font-headline text-xl mb-4 text-white">Career Concierge</h4>
+<p class="text-on-primary-container font-light leading-relaxed">Direct pipelines to the world's most prestigious consulting firms and research institutions.</p>
+</div>
+<div class="border-b border-white/10 pb-8">
+<h4 class="font-headline text-xl mb-4 text-white">Inclusion Office</h4>
+<p class="text-on-primary-container font-light leading-relaxed">Ensuring that every voice within our architecture is heard, respected, and amplified.</p>
+</div>
+<div class="border-b border-white/10 pb-8">
+<h4 class="font-headline text-xl mb-4 text-white">The Dean's Fund</h4>
+<p class="text-on-primary-container font-light leading-relaxed">Emergency financial grants and academic scholarships for unexpected life transitions.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-40 px-12 bg-surface text-center">
+<div class="max-w-3xl mx-auto">
+<h2 class="font-headline text-primary text-[4rem] leading-none mb-10">Will You Join The <br/><span class="italic font-light">Legacy?</span></h2>
+<div class="flex flex-col md:flex-row gap-6 justify-center">
+<button class="bg-primary text-on-primary px-12 py-5 bespoke-bevel font-label text-sm tracking-[0.2em] uppercase transition-all hover:px-14" data-link="admissions.html" type="button">Request Prospectus</button>
+<button class="border border-outline px-12 py-5 font-label text-sm tracking-[0.2em] uppercase transition-all hover:bg-surface-container-low" data-link="campus-life.html" type="button">Book a Campus Tour</button>
+</div>
+<p class="mt-12 text-secondary font-label text-xs uppercase tracking-widest opacity-50">Applications for the Class of 2026 are now open.</p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+
+<footer class="bg-blue-950 dark:bg-black w-full relative mt-auto">
+<div class="max-w-[1600px] mx-auto px-5 sm:px-8 md:px-12 lg:px-24 py-16 md:py-20">
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-12 border-b border-white/10 pb-12 md:pb-14">
+<div>
+<div class="font-serif text-3xl font-black text-amber-400 mb-5">The Chancellor</div>
+<p class="text-slate-300 leading-relaxed max-w-sm">A cohesive demo campus website connecting admissions, academics, campus life, faculty, news, and inquiry journeys.</p>
+<div class="flex gap-4 mt-6">
+<a aria-label="Home" class="inline-flex items-center justify-center w-10 h-10 border border-white/10 text-amber-400 hover:border-amber-400/60 transition-colors" href="index.html"><span class="material-symbols-outlined text-[20px]">public</span></a>
+<a aria-label="Programs" class="inline-flex items-center justify-center w-10 h-10 border border-white/10 text-amber-400 hover:border-amber-400/60 transition-colors" href="programs.html"><span class="material-symbols-outlined text-[20px]">school</span></a>
+<a aria-label="Gallery" class="inline-flex items-center justify-center w-10 h-10 border border-white/10 text-amber-400 hover:border-amber-400/60 transition-colors" href="gallery.html"><span class="material-symbols-outlined text-[20px]">photo_library</span></a>
+</div>
+</div>
+<div>
+<h3 class="text-amber-400 font-bold uppercase tracking-[0.22em] text-xs mb-5">Explore</h3>
+<ul class="space-y-3 text-slate-300">
+<li><a class="hover:text-white transition-colors" href="about.html">About the institution</a></li>
+<li><a class="hover:text-white transition-colors" href="admissions.html">Admissions</a></li>
+<li><a class="hover:text-white transition-colors" href="programs.html">Academic programs</a></li>
+<li><a class="hover:text-white transition-colors" href="cs-engineering.html">CS &amp; Engineering detail</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-amber-400 font-bold uppercase tracking-[0.22em] text-xs mb-5">Campus</h3>
+<ul class="space-y-3 text-slate-300">
+<li><a class="hover:text-white transition-colors" href="campus-life.html">Campus life</a></li>
+<li><a class="hover:text-white transition-colors" href="faculty.html">Faculty</a></li>
+<li><a class="hover:text-white transition-colors" href="events-news.html">Events &amp; news</a></li>
+<li><a class="hover:text-white transition-colors" href="contact.html">Visit &amp; contact</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-amber-400 font-bold uppercase tracking-[0.22em] text-xs mb-5">Stay connected</h3>
+<p class="text-slate-300 text-sm leading-relaxed mb-4">This demo includes a front-end-only newsletter interaction.</p>
+<form class="site-newsletter-form flex flex-col sm:flex-row gap-3">
+<input class="min-w-0 flex-1 bg-white/5 border border-white/10 text-white placeholder:text-slate-500 px-4 py-3 focus:outline-none focus:ring-1 focus:ring-amber-500" placeholder="Email address" required="" type="email"/>
+<button class="bg-amber-400 text-blue-950 px-5 py-3 font-bold uppercase text-xs tracking-[0.18em]" type="submit">Join</button>
+</form>
+<p class="text-slate-500 text-xs mt-5">© 2026 The Digital Chancellor. Demo project.</p>
+</div>
+</div>
+</div>
+</footer>
+
+</body></html>

@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;0,900;1,400&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-dim": "#dadad9",
+              "on-background": "#1a1c1c",
+              "on-surface": "#1a1c1c",
+              "background": "#faf9f8",
+              "on-tertiary": "#ffffff",
+              "on-secondary": "#ffffff",
+              "on-surface-variant": "#44474e",
+              "on-tertiary-container": "#b18000",
+              "on-error": "#ffffff",
+              "inverse-surface": "#2f3130",
+              "on-secondary-container": "#54647a",
+              "tertiary-fixed": "#ffdea6",
+              "on-primary-fixed-variant": "#2d476f",
+              "inverse-on-surface": "#f1f0f0",
+              "surface-container": "#eeeeed",
+              "on-error-container": "#93000a",
+              "tertiary": "#120a00",
+              "error-container": "#ffdad6",
+              "primary": "#000a1e",
+              "tertiary-container": "#2e1f00",
+              "outline-variant": "#c4c6cf",
+              "outline": "#74777f",
+              "inverse-primary": "#aec7f6",
+              "surface": "#faf9f8",
+              "surface-variant": "#e3e2e1",
+              "error": "#ba1a1a",
+              "surface-bright": "#faf9f8",
+              "surface-container-lowest": "#ffffff",
+              "tertiary-fixed-dim": "#f7bd48",
+              "primary-fixed-dim": "#aec7f6",
+              "surface-container-low": "#f4f3f2",
+              "on-secondary-fixed": "#0b1c30",
+              "secondary-fixed-dim": "#b7c8e1",
+              "on-tertiary-fixed-variant": "#5d4200",
+              "on-primary-fixed": "#001b3d",
+              "on-primary": "#ffffff",
+              "surface-container-highest": "#e3e2e1",
+              "on-tertiary-fixed": "#271900",
+              "secondary": "#505f76",
+              "on-secondary-fixed-variant": "#38485d",
+              "primary-container": "#002147",
+              "secondary-fixed": "#d3e4fe",
+              "secondary-container": "#d0e1fb",
+              "surface-container-high": "#e9e8e7",
+              "primary-fixed": "#d6e3ff",
+              "on-primary-container": "#708ab5",
+              "surface-tint": "#465f88"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .ink-grain {
+            position: relative;
+        }
+        .ink-grain::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.03;
+            pointer-events: none;
+        }
+        .letterpress {
+            border-bottom: 1px solid #f7bd48;
+        }
+    </style>
+<title>Faculty | The Digital Chancellor</title><link href="assets/css/site.css" rel="stylesheet"/><script defer="True" src="assets/js/site.js"></script></head>
+<body class="bg-surface text-on-surface font-body selection:bg-tertiary-fixed selection:text-on-tertiary-fixed site-body" data-page="faculty">
+<!-- Top Navigation -->
+
+<header aria-label="Main" class="site-header fixed inset-x-0 top-0 z-50">
+<div class="max-w-[1600px] mx-auto px-5 sm:px-8 md:px-12 lg:px-24 pt-4">
+<div class="site-header-inner flex items-center justify-between gap-4 bg-stone-50/90 dark:bg-slate-950/90 border border-black/5 dark:border-white/10 backdrop-blur-xl shadow-[0_18px_60px_-28px_rgba(15,23,42,0.35)] px-4 sm:px-6 py-4">
+<a class="shrink-0 font-serif text-xl sm:text-2xl font-bold tracking-tight text-blue-950 dark:text-blue-50" href="index.html">The Chancellor</a>
+<nav aria-label="Primary" class="hidden lg:flex items-center justify-center flex-1 gap-4 xl:gap-6">
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="home" href="index.html">Home</a>
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="about" href="about.html">About</a>
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="admissions" href="admissions.html">Admissions</a>
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="programs" href="programs.html">Programs</a>
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="campus-life" href="campus-life.html">Campus Life</a>
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="faculty" href="faculty.html">Faculty</a>
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="events-news" href="events-news.html">News</a>
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="gallery" href="gallery.html">Gallery</a>
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="contact" href="contact.html">Contact</a>
+</nav>
+<div class="hidden lg:flex items-center gap-3 shrink-0">
+<a class="bg-primary text-on-primary px-5 xl:px-7 py-3 font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase border-b border-tertiary-fixed-dim hover:bg-primary-container transition-all duration-300" href="contact.html#inquiry-form">Inquire</a>
+</div>
+<button aria-controls="site-mobile-menu" aria-expanded="false" aria-label="Open menu" class="site-menu-toggle lg:hidden inline-flex items-center justify-center w-11 h-11 border border-outline-variant/60 text-primary hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[28px]">menu</span>
+</button>
+</div>
+</div>
+<div class="site-mobile-menu lg:hidden" hidden="" id="site-mobile-menu">
+<div class="site-mobile-backdrop absolute inset-0 bg-slate-950/45"></div>
+<div class="site-mobile-panel relative mt-24 mx-5 sm:mx-8 md:mx-12 bg-background border border-outline-variant/60 shadow-2xl p-6">
+<div class="flex items-center justify-between gap-4 mb-6">
+<a class="font-serif text-xl font-bold tracking-tight text-primary" href="index.html">The Chancellor</a>
+<button aria-label="Close menu" class="site-menu-close inline-flex items-center justify-center w-10 h-10 border border-outline-variant/60 text-primary" type="button">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</button>
+</div>
+<nav aria-label="Mobile" class="flex flex-col gap-1">
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="home" href="index.html">Home</a>
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="about" href="about.html">About</a>
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="admissions" href="admissions.html">Admissions</a>
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="programs" href="programs.html">Programs</a>
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="campus-life" href="campus-life.html">Campus Life</a>
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="faculty" href="faculty.html">Faculty</a>
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="events-news" href="events-news.html">News</a>
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="gallery" href="gallery.html">Gallery</a>
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="contact" href="contact.html">Contact</a>
+</nav>
+<a class="mt-6 inline-flex items-center justify-center w-full bg-primary text-on-primary px-6 py-3 font-serif text-xs tracking-[0.18em] uppercase border-b border-tertiary-fixed-dim hover:bg-primary-container transition-all duration-300" href="contact.html#inquiry-form">Inquire</a>
+</div>
+</div>
+</header>
+
+<main class="site-main">
+<!-- Hero Section: Mentorship Focus -->
+<section class="px-12 md:px-24 mb-32 ink-grain">
+<div class="grid grid-cols-12 gap-8 items-end">
+<div class="col-span-12 md:col-span-7">
+<span class="font-label text-secondary text-sm tracking-widest uppercase block mb-6">The Academic Vanguard</span>
+<h1 class="font-headline text-primary text-6xl md:text-8xl leading-[1.1] tracking-tight mb-8">
+                        Shaping the Minds of <span class="text-tertiary-fixed-dim">Tomorrow</span>.
+                    </h1>
+<p class="font-body text-secondary text-xl max-w-xl leading-relaxed">
+                        Our faculty are more than educators; they are lifelong mentors, distinguished researchers, and the architects of intellectual curiosity.
+                    </p>
+</div>
+<div class="col-span-12 md:col-span-5 relative">
+<div class="aspect-[4/5] bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Distinguished professor in a wood-paneled office mentoring a young graduate student over open leather-bound books, soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtMw9m1Bqp8F9NWssL0PNJID8mqroQitKZbPq5i_WW-_gH7Sivx0w_hZXFZOm6TBcJ-gItnOxUzDXrY7_-RGn4UIDnaMvRV4fcfJcWVgFIVoif--rcK8AicNDg2kvIRduFoZPUdEQnjtyN6sZx6-xRAl9FLLGav-2uPcMK1mnkZ7Zy5Sz-bd-ox7KHs3i_LWm-IVs7tFL86kWr4KwtiHIJ9UFkbpnWCta23g-VHwlHpAQc7uytUbod4Oeg8Ic04bHr95zWxwJ_hA"/>
+</div>
+<div class="absolute -bottom-8 -left-8 bg-primary text-on-primary p-8 hidden lg:block">
+<p class="font-headline text-3xl">1:4</p>
+<p class="font-label text-[10px] tracking-widest uppercase text-outline-variant">Faculty-to-Student Ratio</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Editorial Feature: Featured Faculty Spotlight -->
+<section class="mb-32 bg-surface-container-low py-32 ink-grain">
+<div class="px-12 md:px-24">
+<div class="grid grid-cols-12 gap-12 items-center">
+<div class="col-span-12 md:col-span-6 lg:col-start-2">
+<div class="aspect-square bg-white p-4 shadow-[40px_40px_60px_-15px_rgba(26,28,28,0.05)]">
+<img class="w-full h-full object-cover" data-alt="Editorial portrait of a distinguished female scholar with grey hair in a charcoal blazer, standing against a minimalist library background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2ZG-WBlKunw8vG0_LQ2GZsQsf3jaIohEW25FMe_ulSfjTBayMCUHdwf24g0PRVZTW6xkBWqj_jUMJxpn4ZP4mYLXbpsAW6xUq9FQD_rLwO1SiBI_vHQ5Tj07d3lNWmzEy3xV6Hc_jI30cDD2CnMyhaMEjuUkvcDuXIG9OS2CMhjntjQrWEuWFQOO_eaInyOWFoQmhc0dW6mQaWRqoFuArFSEKuNvU6st_yAVkjyUs0dWNbqfiaj9mUIvCpgpNpWV9oNgsETEs1w"/>
+</div>
+</div>
+<div class="col-span-12 md:col-span-5">
+<h2 class="font-headline text-primary text-4xl mb-6">Dr. Elena Von Stein</h2>
+<p class="font-label text-tertiary-fixed-dim text-sm tracking-widest uppercase mb-8">Chair of Theoretical Ethics</p>
+<div class="space-y-6 text-secondary leading-relaxed">
+<p>"Research is a conversation across centuries. My role is to ensure our students have the vocabulary to contribute meaningfully to that dialogue."</p>
+<p class="text-sm italic">— Recipient of the 2023 Global Humanities Grant</p>
+</div>
+<div class="mt-12 flex gap-4">
+<button class="bg-primary text-on-primary px-10 py-4 letterpress text-xs font-bold tracking-widest uppercase">View Publications</button>
+<button class="px-10 py-4 border border-outline-variant/30 text-xs font-bold tracking-widest uppercase hover:bg-surface-container-high transition-colors" data-link="faculty.html" type="button">Biography</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Filter & Search Section -->
+<section class="px-12 md:px-24 mb-16">
+<div class="flex flex-col md:flex-row justify-between items-end gap-8 border-b border-outline-variant/20 pb-8">
+<div>
+<h3 class="font-headline text-2xl text-primary mb-2">Registry</h3>
+<p class="font-label text-sm text-secondary">Discover expertise across 14 departments</p>
+</div>
+<div class="flex flex-wrap gap-6 items-center w-full md:w-auto">
+<div class="relative w-full md:w-64">
+<input class="w-full bg-transparent border-0 border-b border-outline py-2 pl-0 focus:ring-0 focus:border-primary transition-colors font-body text-sm placeholder:text-outline/50" placeholder="Search by name or keyword" type="text"/>
+<span class="material-symbols-outlined absolute right-0 bottom-2 text-outline text-lg">search</span>
+</div>
+<div class="flex gap-4">
+<button class="flex items-center gap-2 font-label text-xs tracking-widest uppercase text-secondary hover:text-primary transition-colors">
+                            Department <span class="material-symbols-outlined text-sm">expand_more</span>
+</button>
+<button class="flex items-center gap-2 font-label text-xs tracking-widest uppercase text-secondary hover:text-primary transition-colors">
+                            Expertise <span class="material-symbols-outlined text-sm">expand_more</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Faculty Grid -->
+<section class="px-12 md:px-24 mb-32">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-x-12 gap-y-24">
+<!-- Faculty Card 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden mb-6 bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Professional studio portrait of a male professor in a navy sweater, neutral grey background, high-end editorial lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6Hlq9TrllbpmeyNlNbCk1QkIJizFpCFqwvpEZYUJGM8hpO5PAOS59ecQ5SmavTfyijOE3WdYyRR-g3V6x90sTlqX10MAniqwPqZvQbc4AF_J3YOSxPALc3C8p_ZMWyOvJJtcdvKtf27L6wlmCMA-3Bj2zxPtV-QHwyVVm5d90SqyB6Fzw4oikYY67C4zYwV_AixR_nexjzj-y5c0cYTnWtcXC4WYEAzvVHKiRmW-RgstHLuV6m4VHhRi31kkTYRCEd8wEeqZFRQ"/>
+</div>
+<h4 class="font-headline text-xl text-primary mb-1">Dr. Julian Thorne</h4>
+<p class="font-label text-xs tracking-widest uppercase text-secondary mb-4">Department of Archaeology</p>
+<div class="space-y-2">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-xs text-tertiary-fixed-dim mt-0.5" data-weight="fill">school</span>
+<span class="text-xs text-secondary font-medium">PhD, Oxford University</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-xs text-tertiary-fixed-dim mt-0.5" data-weight="fill">verified</span>
+<span class="text-xs text-secondary font-medium truncate">Mesoamerican Epigraphy, Field Tech</span>
+</div>
+</div>
+</div>
+<!-- Faculty Card 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden mb-6 bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Close-up portrait of a woman of color, professional academic attire, soft natural lighting in an atrium" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOFsZVEZNK_xTkdtRA0FFby64Yf6P0puH0C4zrOCxlrRqFl3jTLKbAgLl2_MnQYy7C8qRHAVAbFKAdeNfn4pSqxSa1qWqyIuhMJWaUt76_o1w3SHt7NdA7hl4h4Y_I8LTcwiYhZ6NCFR4qxjQ6KRR7ShiHsEinRNvDmCWcWf85OhdoQYTpkXY4emtEJxPT1jrKsrwilrH6GDmUjNBfkpczp_Z84LtDXLY8BFkTUxGHETOJmoxK5lJotBNR1bJhJtN_nyd_v0RNqw"/>
+</div>
+<h4 class="font-headline text-xl text-primary mb-1">Dr. Sarah Mensah</h4>
+<p class="font-label text-xs tracking-widest uppercase text-secondary mb-4">Faculty of Applied Sciences</p>
+<div class="space-y-2">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-xs text-tertiary-fixed-dim mt-0.5" data-weight="fill">school</span>
+<span class="text-xs text-secondary font-medium">ScD, MIT</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-xs text-tertiary-fixed-dim mt-0.5" data-weight="fill">verified</span>
+<span class="text-xs text-secondary font-medium truncate">Neural Engineering, Robotics</span>
+</div>
+</div>
+</div>
+<!-- Faculty Card 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden mb-6 bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Middle-aged man in academic robes, scholarly and authoritative expression, warm library background lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7G8Xthp73VmlVNNRq-wdr75H9llMltmbaK3mlgJfj4RiMz_NU1gfT-UZL4ZjqbOCAf89hmIl8s5Ueo2x_6ITeMfJK3snt33Xh8UgzfdZpO4H-8ONw805IRCidEA3_4lqRadaDN3F3SxQoUcl9soGqExj3GEByfYDD-moSA2gwNpAU4JkqEGTQQuAgd4Q-gecPQ6MgmSu76zuHq9KOuLJ132uxRCn3Rjwsgvx3-woFiNJejHeHGWP0NIWKVZKwt09Tkijoh6hCtA"/>
+</div>
+<h4 class="font-headline text-xl text-primary mb-1">Prof. Alistair Vance</h4>
+<p class="font-label text-xs tracking-widest uppercase text-secondary mb-4">Political Economy</p>
+<div class="space-y-2">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-xs text-tertiary-fixed-dim mt-0.5" data-weight="fill">school</span>
+<span class="text-xs text-secondary font-medium">MA, London School of Economics</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-xs text-tertiary-fixed-dim mt-0.5" data-weight="fill">verified</span>
+<span class="text-xs text-secondary font-medium truncate">Sovereign Debt, Game Theory</span>
+</div>
+</div>
+</div>
+<!-- Faculty Card 4 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden mb-6 bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Candid-style professional portrait of a woman with glasses, smiling warmly, holding a leather notebook, blurred campus background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsxj6iwA2GFyxHWkdM3X9LXD_6TIKKwh7_KKOdI2j4tA2UK5-2o1E7jXOIxMYK1ab5RuDGsZB7ZP5HJ0AeAxGlp46Fu43Kq__NIaZvXsPW2q_VRIlkRHkRaU2EDkDYYq_TaUqhUEWPU5ivJJgQAjrzYKJRkZT06a4SPQCTd0t0ujV2Un3r9ySNzFOcBt4cq82fkJRkAJ9U9xc0aYdA9yk3MQCPJvoBn22jd1z8UifeCEw1-ng2gFpTgqVNj-dpi0PLC0JQn8yzKQ"/>
+</div>
+<h4 class="font-headline text-xl text-primary mb-1">Dr. Catherine Wu</h4>
+<p class="font-label text-xs tracking-widest uppercase text-secondary mb-4">Department of Literature</p>
+<div class="space-y-2">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-xs text-tertiary-fixed-dim mt-0.5" data-weight="fill">school</span>
+<span class="text-xs text-secondary font-medium">PhD, Stanford University</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-xs text-tertiary-fixed-dim mt-0.5" data-weight="fill">verified</span>
+<span class="text-xs text-secondary font-medium truncate">Modernism, Comparative Poetry</span>
+</div>
+</div>
+</div>
+<!-- Faculty Card 5 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden mb-6 bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Male scholar in casual professorial attire, leaning against a whiteboard with complex diagrams, bright studio light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuozbM698ZEpv2AA9HBKMNLTFIgoueTd1twhAeq_pIyPamJdFYPKJjXmmLmTFubaqcp57Qc8qgjykuc3Q5CmX1JQixA9grQIMBL-BMmn_fREklsoUpqfR809XJQYMsALq2eLJM3tC-DVQdtjCq19IpSXuTfD78p-v6PdQu5Mzu494pXHn5hawxTiFJJKIsUmQvjUMVR4aaiPGhOEeH2zo6vdtofgBGSSgVaXshPrOrWBeHpuIweJiCK4g51Q2hNIs1GdnFqrSAww"/>
+</div>
+<h4 class="font-headline text-xl text-primary mb-1">Dr. Marcus Reed</h4>
+<p class="font-label text-xs tracking-widest uppercase text-secondary mb-4">Logic &amp; Mathematics</p>
+<div class="space-y-2">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-xs text-tertiary-fixed-dim mt-0.5" data-weight="fill">school</span>
+<span class="text-xs text-secondary font-medium">PhD, ETH Zurich</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-xs text-tertiary-fixed-dim mt-0.5" data-weight="fill">verified</span>
+<span class="text-xs text-secondary font-medium truncate">Set Theory, Cryptography</span>
+</div>
+</div>
+</div>
+<!-- Faculty Card 6 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden mb-6 bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Close-up of a female academic with a serious and contemplative expression, dark studio background, dramatic rim lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0Ps-79uD39v5aiD61HO_AM93v6h_WjLY4JFfz9Ga66QwdqyCEn3CupAwi1uf-RAWuLqXNmEp2POknHO_1M9fNfgjuDeBkasdwxE-4Kdf60FYJ0nD7GbS7MBQviZJBKozcl5HTBZTH7RjgMmuhQIglBqplyLUYG_A3r7Ju_o-V8hQD0hWkVgUFCdlUc5Kki063gszWSN3i0rSa6RxnGnYIM48UVYWppkYzICIGWL66XgzKBmpzCYeWlwbDBOgcL-e5Gp-iNQMYeQ"/>
+</div>
+<h4 class="font-headline text-xl text-primary mb-1">Dr. Anika Sharma</h4>
+<p class="font-label text-xs tracking-widest uppercase text-secondary mb-4">Global Sociology</p>
+<div class="space-y-2">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-xs text-tertiary-fixed-dim mt-0.5" data-weight="fill">school</span>
+<span class="text-xs text-secondary font-medium">PhD, JNU Delhi</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-xs text-tertiary-fixed-dim mt-0.5" data-weight="fill">verified</span>
+<span class="text-xs text-secondary font-medium truncate">Urban Displacement, Labor Rights</span>
+</div>
+</div>
+</div>
+<!-- Faculty Card 7 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden mb-6 bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Professional man in business-formal professor attire, standing in a modern glass-walled office, bright morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAM_E4LbcQwwz4fObbg5qxvLSk-XZ32B5P86FQSmfBpPccr0CeYUyVtw5aNaqR6S27uQb1uroSG6zBBM2mRprjmK5t4hQNkvMThZFQYboOX__0wsO6KQIQMRMuEHQsmh0drhofcdAdGDZKgwTEA2JvX6zmmSQjIn7I6Vj_8Ff-fNoUJZul6eLqiXMZf7SwCjr6AvoMFS5IU-b5wDGF7aM0dl6-EMXdhfIIiFFn5OV4rOXkEdit8uRsi8uinnGnXoTVce8Rfbe-jxA"/>
+</div>
+<h4 class="font-headline text-xl text-primary mb-1">Prof. Robert Lang</h4>
+<p class="font-label text-xs tracking-widest uppercase text-secondary mb-4">Strategic Management</p>
+<div class="space-y-2">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-xs text-tertiary-fixed-dim mt-0.5" data-weight="fill">school</span>
+<span class="text-xs text-secondary font-medium">MBA, Harvard Business School</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-xs text-tertiary-fixed-dim mt-0.5" data-weight="fill">verified</span>
+<span class="text-xs text-secondary font-medium truncate">Behavioral Economics, Corporate Governance</span>
+</div>
+</div>
+</div>
+<!-- Empty "Add Your Voice" Slot -->
+<div class="flex flex-col items-center justify-center aspect-[3/4] border border-dashed border-outline-variant group hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-4xl text-outline-variant group-hover:text-primary transition-colors mb-4">person_add</span>
+<p class="font-headline text-lg text-secondary group-hover:text-primary transition-colors">Join the Faculty</p>
+<p class="font-label text-[10px] tracking-widest uppercase text-outline mt-2">Open Positions</p>
+</div>
+</div>
+</section>
+<!-- CTA Section: Mentorship/Contact -->
+<section class="mb-32 px-12 md:px-24">
+<div class="bg-primary p-16 md:p-32 relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary-container to-primary opacity-50"></div>
+<div class="relative z-10 max-w-3xl">
+<h2 class="font-headline text-on-primary text-5xl md:text-7xl mb-8 leading-tight">Begin your <span class="text-tertiary-fixed-dim">Academic Odyssey</span>.</h2>
+<p class="font-body text-on-primary-container text-xl mb-12 leading-relaxed">
+                        Connect with the minds that are redefining their fields. Reach out for mentorship, research partnerships, or admission guidance.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-6">
+<button class="bg-tertiary-fixed-dim text-primary px-12 py-5 font-bold tracking-widest uppercase transition-transform hover:scale-[1.02]" data-link="contact.html#inquiry-form" type="button">Request an Interview</button>
+<button class="border border-on-primary text-on-primary px-12 py-5 font-bold tracking-widest uppercase hover:bg-on-primary hover:text-primary transition-colors">Office Directories</button>
+</div>
+</div>
+<!-- Decorative element -->
+<div class="absolute -right-24 -bottom-24 w-96 h-96 border-[40px] border-tertiary-fixed opacity-10 rotate-12"></div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+
+<footer class="bg-blue-950 dark:bg-black w-full relative mt-auto">
+<div class="max-w-[1600px] mx-auto px-5 sm:px-8 md:px-12 lg:px-24 py-16 md:py-20">
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-12 border-b border-white/10 pb-12 md:pb-14">
+<div>
+<div class="font-serif text-3xl font-black text-amber-400 mb-5">The Chancellor</div>
+<p class="text-slate-300 leading-relaxed max-w-sm">A cohesive demo campus website connecting admissions, academics, campus life, faculty, news, and inquiry journeys.</p>
+<div class="flex gap-4 mt-6">
+<a aria-label="Home" class="inline-flex items-center justify-center w-10 h-10 border border-white/10 text-amber-400 hover:border-amber-400/60 transition-colors" href="index.html"><span class="material-symbols-outlined text-[20px]">public</span></a>
+<a aria-label="Programs" class="inline-flex items-center justify-center w-10 h-10 border border-white/10 text-amber-400 hover:border-amber-400/60 transition-colors" href="programs.html"><span class="material-symbols-outlined text-[20px]">school</span></a>
+<a aria-label="Gallery" class="inline-flex items-center justify-center w-10 h-10 border border-white/10 text-amber-400 hover:border-amber-400/60 transition-colors" href="gallery.html"><span class="material-symbols-outlined text-[20px]">photo_library</span></a>
+</div>
+</div>
+<div>
+<h3 class="text-amber-400 font-bold uppercase tracking-[0.22em] text-xs mb-5">Explore</h3>
+<ul class="space-y-3 text-slate-300">
+<li><a class="hover:text-white transition-colors" href="about.html">About the institution</a></li>
+<li><a class="hover:text-white transition-colors" href="admissions.html">Admissions</a></li>
+<li><a class="hover:text-white transition-colors" href="programs.html">Academic programs</a></li>
+<li><a class="hover:text-white transition-colors" href="cs-engineering.html">CS &amp; Engineering detail</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-amber-400 font-bold uppercase tracking-[0.22em] text-xs mb-5">Campus</h3>
+<ul class="space-y-3 text-slate-300">
+<li><a class="hover:text-white transition-colors" href="campus-life.html">Campus life</a></li>
+<li><a class="hover:text-white transition-colors" href="faculty.html">Faculty</a></li>
+<li><a class="hover:text-white transition-colors" href="events-news.html">Events &amp; news</a></li>
+<li><a class="hover:text-white transition-colors" href="contact.html">Visit &amp; contact</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-amber-400 font-bold uppercase tracking-[0.22em] text-xs mb-5">Stay connected</h3>
+<p class="text-slate-300 text-sm leading-relaxed mb-4">This demo includes a front-end-only newsletter interaction.</p>
+<form class="site-newsletter-form flex flex-col sm:flex-row gap-3">
+<input class="min-w-0 flex-1 bg-white/5 border border-white/10 text-white placeholder:text-slate-500 px-4 py-3 focus:outline-none focus:ring-1 focus:ring-amber-500" placeholder="Email address" required="" type="email"/>
+<button class="bg-amber-400 text-blue-950 px-5 py-3 font-bold uppercase text-xs tracking-[0.18em]" type="submit">Join</button>
+</form>
+<p class="text-slate-500 text-xs mt-5">© 2026 The Digital Chancellor. Demo project.</p>
+</div>
+</div>
+</div>
+</footer>
+
+</body></html>

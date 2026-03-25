@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Academic Programs | The Digital Chancellor</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;0,900;1,400&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-dim": "#dadad9",
+              "on-background": "#1a1c1c",
+              "on-surface": "#1a1c1c",
+              "background": "#faf9f8",
+              "on-tertiary": "#ffffff",
+              "on-secondary": "#ffffff",
+              "on-surface-variant": "#44474e",
+              "on-tertiary-container": "#b18000",
+              "on-error": "#ffffff",
+              "inverse-surface": "#2f3130",
+              "on-secondary-container": "#54647a",
+              "tertiary-fixed": "#ffdea6",
+              "on-primary-fixed-variant": "#2d476f",
+              "inverse-on-surface": "#f1f0f0",
+              "surface-container": "#eeeeed",
+              "on-error-container": "#93000a",
+              "tertiary": "#120a00",
+              "error-container": "#ffdad6",
+              "primary": "#000a1e",
+              "tertiary-container": "#2e1f00",
+              "outline-variant": "#c4c6cf",
+              "outline": "#74777f",
+              "inverse-primary": "#aec7f6",
+              "surface": "#faf9f8",
+              "surface-variant": "#e3e2e1",
+              "error": "#ba1a1a",
+              "surface-bright": "#faf9f8",
+              "surface-container-lowest": "#ffffff",
+              "tertiary-fixed-dim": "#f7bd48",
+              "primary-fixed-dim": "#aec7f6",
+              "surface-container-low": "#f4f3f2",
+              "on-secondary-fixed": "#0b1c30",
+              "secondary-fixed-dim": "#b7c8e1",
+              "on-tertiary-fixed-variant": "#5d4200",
+              "on-primary-fixed": "#001b3d",
+              "on-primary": "#ffffff",
+              "surface-container-highest": "#e3e2e1",
+              "on-tertiary-fixed": "#271900",
+              "secondary": "#505f76",
+              "on-secondary-fixed-variant": "#38485d",
+              "primary-container": "#002147",
+              "secondary-fixed": "#d3e4fe",
+              "secondary-container": "#d0e1fb",
+              "surface-container-high": "#e9e8e7",
+              "primary-fixed": "#d6e3ff",
+              "on-primary-container": "#708ab5",
+              "surface-tint": "#465f88"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .ink-grain {
+            position: relative;
+        }
+        .ink-grain::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.03;
+            mix-blend-mode: multiply;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .legacy-bevel {
+            border-bottom: 1px solid #f7bd48;
+        }
+        .text-shadow-subtle {
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+    </style>
+<link href="assets/css/site.css" rel="stylesheet"/><script defer="True" src="assets/js/site.js"></script></head>
+<body class="bg-surface text-on-surface font-body selection:bg-tertiary-fixed-dim selection:text-tertiary site-body" data-page="programs">
+<!-- Shared Component: TopNavBar -->
+
+<header aria-label="Main" class="site-header fixed inset-x-0 top-0 z-50">
+<div class="max-w-[1600px] mx-auto px-5 sm:px-8 md:px-12 lg:px-24 pt-4">
+<div class="site-header-inner flex items-center justify-between gap-4 bg-stone-50/90 dark:bg-slate-950/90 border border-black/5 dark:border-white/10 backdrop-blur-xl shadow-[0_18px_60px_-28px_rgba(15,23,42,0.35)] px-4 sm:px-6 py-4">
+<a class="shrink-0 font-serif text-xl sm:text-2xl font-bold tracking-tight text-blue-950 dark:text-blue-50" href="index.html">The Chancellor</a>
+<nav aria-label="Primary" class="hidden lg:flex items-center justify-center flex-1 gap-4 xl:gap-6">
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="home" href="index.html">Home</a>
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="about" href="about.html">About</a>
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="admissions" href="admissions.html">Admissions</a>
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="programs" href="programs.html">Programs</a>
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="campus-life" href="campus-life.html">Campus Life</a>
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="faculty" href="faculty.html">Faculty</a>
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="events-news" href="events-news.html">News</a>
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="gallery" href="gallery.html">Gallery</a>
+<a class="site-nav-link font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase text-slate-600 dark:text-slate-300 hover:text-amber-600 transition-colors" data-page-link="contact" href="contact.html">Contact</a>
+</nav>
+<div class="hidden lg:flex items-center gap-3 shrink-0">
+<a class="bg-primary text-on-primary px-5 xl:px-7 py-3 font-serif text-[11px] xl:text-xs tracking-[0.18em] uppercase border-b border-tertiary-fixed-dim hover:bg-primary-container transition-all duration-300" href="contact.html#inquiry-form">Inquire</a>
+</div>
+<button aria-controls="site-mobile-menu" aria-expanded="false" aria-label="Open menu" class="site-menu-toggle lg:hidden inline-flex items-center justify-center w-11 h-11 border border-outline-variant/60 text-primary hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[28px]">menu</span>
+</button>
+</div>
+</div>
+<div class="site-mobile-menu lg:hidden" hidden="" id="site-mobile-menu">
+<div class="site-mobile-backdrop absolute inset-0 bg-slate-950/45"></div>
+<div class="site-mobile-panel relative mt-24 mx-5 sm:mx-8 md:mx-12 bg-background border border-outline-variant/60 shadow-2xl p-6">
+<div class="flex items-center justify-between gap-4 mb-6">
+<a class="font-serif text-xl font-bold tracking-tight text-primary" href="index.html">The Chancellor</a>
+<button aria-label="Close menu" class="site-menu-close inline-flex items-center justify-center w-10 h-10 border border-outline-variant/60 text-primary" type="button">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</button>
+</div>
+<nav aria-label="Mobile" class="flex flex-col gap-1">
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="home" href="index.html">Home</a>
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="about" href="about.html">About</a>
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="admissions" href="admissions.html">Admissions</a>
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="programs" href="programs.html">Programs</a>
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="campus-life" href="campus-life.html">Campus Life</a>
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="faculty" href="faculty.html">Faculty</a>
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="events-news" href="events-news.html">News</a>
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="gallery" href="gallery.html">Gallery</a>
+<a class="site-mobile-link font-serif text-lg tracking-[0.16em] uppercase text-primary hover:text-amber-600 transition-colors py-2 border-b border-outline-variant/40" data-page-link="contact" href="contact.html">Contact</a>
+</nav>
+<a class="mt-6 inline-flex items-center justify-center w-full bg-primary text-on-primary px-6 py-3 font-serif text-xs tracking-[0.18em] uppercase border-b border-tertiary-fixed-dim hover:bg-primary-container transition-all duration-300" href="contact.html#inquiry-form">Inquire</a>
+</div>
+</div>
+</header>
+
+<main class="site-main">
+<!-- Hero Section -->
+<section class="px-12 md:px-24 mb-32 grid grid-cols-12 gap-8 items-end">
+<div class="col-span-12 md:col-span-7">
+<h1 class="font-headline text-[clamp(2.5rem,8vw,4.5rem)] leading-none font-black text-primary -tracking-[0.04em] mb-8">
+                    Architects of <span class="text-tertiary-fixed-dim italic font-serif font-normal">the New</span> Enlightenment.
+                </h1>
+<p class="font-body text-xl text-secondary max-w-xl leading-relaxed">
+                    Our academic framework transcends traditional boundaries, merging rigorous classical foundations with the computational frontiers of the 21st century.
+                </p>
+</div>
+<div class="col-span-12 md:col-span-5 relative">
+<div class="aspect-[4/5] bg-surface-container relative overflow-hidden group">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100" data-alt="stately neo-gothic university architecture with ivy-covered stone walls and large arched windows under a soft morning mist" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXxvjwSVY9P3SDj51eHce5Iyi0tbDMXZuHVJHsvfOE9ZxMh_OjhZLXoXiQXD24LE604GQp54CqsHrn4i9881I17xHlaYw2JMEk0sHoJ7w3cUtjR1yR7wo3zCvYVsjO15QJTZsvya_Joq4vyPa1sG_L4Z7rHFbON1gfkJ9iThHRiDi31C_lD6aYf7gbkgwvaI1ryepbf-wkeetolux01oKIzmxtE5ivzrdBw_kZzToV396g70Hw-fqH1t_TN6b8Io2_lsmwDb_RBw"/>
+<div class="absolute bottom-0 left-0 p-8 bg-surface/90 backdrop-blur-sm max-w-[80%]">
+<span class="font-label text-xs uppercase tracking-[0.2em] text-tertiary-fixed-dim mb-2 block">Founding Pillar</span>
+<p class="font-serif text-lg leading-tight text-primary">The commitment to critical inquiry and ethical leadership since 1894.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Category Filter Chips -->
+<section class="px-12 md:px-24 mb-16 overflow-x-auto">
+<div class="flex gap-4 border-b border-outline-variant pb-4 whitespace-nowrap">
+<button class="px-6 py-2 bg-primary text-on-primary font-label text-xs uppercase tracking-widest transition-all">All Disciplines</button>
+<button class="px-6 py-2 hover:bg-surface-container-high text-secondary font-label text-xs uppercase tracking-widest transition-all">Humanities &amp; Arts</button>
+<button class="px-6 py-2 hover:bg-surface-container-high text-secondary font-label text-xs uppercase tracking-widest transition-all">Computational Sciences</button>
+<button class="px-6 py-2 hover:bg-surface-container-high text-secondary font-label text-xs uppercase tracking-widest transition-all">Global Economics</button>
+<button class="px-6 py-2 hover:bg-surface-container-high text-secondary font-label text-xs uppercase tracking-widest transition-all">Bio-Ethics</button>
+<button class="px-6 py-2 hover:bg-surface-container-high text-secondary font-label text-xs uppercase tracking-widest transition-all">Law &amp; Governance</button>
+</div>
+</section>
+<!-- Program Grid (Asymmetric Bento) -->
+<section class="px-12 md:px-24 mb-32">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Large Card -->
+<div class="md:col-span-8 bg-surface-container-low p-12 ink-grain relative group">
+<div class="flex justify-between items-start mb-12">
+<span class="px-4 py-1 border border-outline/30 text-[10px] uppercase tracking-widest text-secondary">Premier Fellowship</span>
+<span class="font-label text-sm text-outline">Code: ARCH-99</span>
+</div>
+<h3 class="font-headline text-4xl text-primary mb-6 leading-tight max-w-lg">Advanced Systems Architecture &amp; Digital Governance</h3>
+<p class="text-secondary mb-12 max-w-md leading-relaxed">A dual-track program investigating the intersection of blockchain ethics, urban planning, and sovereign digital identity.</p>
+<div class="flex gap-12 border-t border-outline-variant/30 pt-8">
+<div>
+<span class="block font-label text-[10px] uppercase tracking-widest text-outline mb-1">Duration</span>
+<span class="font-serif text-lg italic">24 Months</span>
+</div>
+<div>
+<span class="block font-label text-[10px] uppercase tracking-widest text-outline mb-1">Level</span>
+<span class="font-serif text-lg italic">Post-Doctorate</span>
+</div>
+</div>
+<div class="absolute top-12 right-12 w-32 h-32 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-[8rem]" style="font-variation-settings: 'FILL' 1;">account_balance</span>
+</div>
+</div>
+<!-- Small Card 1 -->
+<div class="md:col-span-4 bg-surface-container-highest p-8 flex flex-col justify-between">
+<div>
+<span class="text-tertiary-fixed-dim font-black text-4xl mb-6 block">01</span>
+<h4 class="font-serif text-2xl text-primary mb-4 leading-tight">Comparative Literature &amp; Neuro-Linguistics</h4>
+<p class="text-sm text-secondary leading-relaxed">Analyzing how narrative structures rewire neural pathways through the lens of classical texts.</p>
+</div>
+<div class="pt-6">
+<span class="font-label text-[10px] uppercase tracking-widest text-outline mb-1 block">Degree Awarded</span>
+<span class="font-serif text-lg italic">M.Phil</span>
+</div>
+</div>
+<!-- Small Card 2 -->
+<div class="md:col-span-4 bg-white p-8 flex flex-col justify-between border-b-4 border-primary">
+<div>
+<span class="text-tertiary-fixed-dim font-black text-4xl mb-6 block">02</span>
+<h4 class="font-serif text-2xl text-primary mb-4 leading-tight">Quantitative Bio-Ethics</h4>
+<p class="text-sm text-secondary leading-relaxed">Ethical frameworks for the genomic era, blending statistical rigor with moral philosophy.</p>
+</div>
+<div class="pt-6">
+<span class="font-label text-[10px] uppercase tracking-widest text-outline mb-1 block">Duration</span>
+<span class="font-serif text-lg italic">18 Months</span>
+</div>
+</div>
+<!-- Medium Card Overlap -->
+<div class="md:col-span-8 bg-primary text-on-primary p-12 relative overflow-hidden group">
+<div class="relative z-10 h-full flex flex-col justify-between">
+<div>
+<h3 class="font-headline text-3xl mb-4">Interstellar Resource Law</h3>
+<p class="text-on-primary-container max-w-md opacity-80 mb-8">Developing the legislative bedrock for off-world exploration and commercial mining rights in the 22nd century.</p>
+</div>
+<div class="flex items-center gap-6">
+<button class="border border-on-primary/30 px-6 py-2 font-label text-[10px] tracking-widest uppercase hover:bg-white hover:text-primary transition-all" data-link="programs.html#curriculum" type="button">View Curriculum</button>
+<span class="font-serif italic text-on-primary/60 text-sm">Now accepting Autumn 2025 cohort</span>
+</div>
+</div>
+<img class="absolute top-0 right-0 w-1/2 h-full object-cover opacity-20 grayscale group-hover:scale-110 transition-transform duration-1000" data-alt="abstract satellite imagery of earth at night with glowing data networks and deep blue oceanic shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsszvZnZ7NbvpGkXACtr9Cb8Ppxgps1ihO6JG6O5ObOSujwrozArxQx2OY0qkjtbZefZgIe79sKQ8AuXsVZ9iF4ll-f1fdIIOE3Xay_0hvNOWw3W7dScS6Ul7xskPrenTekrWQmCgd_f4gDaOflUWD_bdogO5Nsne6cz8ndrfp5X85jioxiSnGwGFh3gLjAK_vGTfxdULlpzE7sVP-s1ERrTxv4q3LNfAA06FYDeS55daWNkVLDP6464CIelqkuWHLoCDa6S2d4g"/>
+</div>
+</div>
+</section>
+<!-- Department Highlights (Rich Texture) -->
+<section class="bg-primary-container text-on-primary-container py-32 ink-grain relative overflow-hidden">
+<div class="px-12 md:px-24 grid grid-cols-12 gap-8 relative z-10">
+<div class="col-span-12 md:col-span-4">
+<span class="font-label text-xs uppercase tracking-[0.4em] text-tertiary-fixed-dim mb-6 block">Faculties</span>
+<h2 class="font-headline text-5xl leading-tight mb-8">The Pillars of Intellectual Heritage</h2>
+</div>
+<div class="col-span-12 md:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-12">
+<div class="border-l border-on-primary-container/20 pl-8 py-4">
+<h4 class="font-serif text-2xl mb-4">The Lyceum of Applied Logic</h4>
+<p class="text-on-primary-container/70 text-sm leading-relaxed mb-6">Where philosophy meets engineering. Focusing on the logic gates of future civilization.</p>
+<a class="text-tertiary-fixed-dim font-label text-[10px] uppercase tracking-widest flex items-center gap-2 group" href="cs-engineering.html">
+                            Explore Department <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_right_alt</span>
+</a>
+</div>
+<div class="border-l border-on-primary-container/20 pl-8 py-4">
+<h4 class="font-serif text-2xl mb-4">Institute of Global Resilience</h4>
+<p class="text-on-primary-container/70 text-sm leading-relaxed mb-6">Solving the climate-capital paradox through regenerative economic modeling and policy.</p>
+<a class="text-tertiary-fixed-dim font-label text-[10px] uppercase tracking-widest flex items-center gap-2 group" href="contact.html#inquiry-form">
+                            Explore Department <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_right_alt</span>
+</a>
+</div>
+<div class="border-l border-on-primary-container/20 pl-8 py-4">
+<h4 class="font-serif text-2xl mb-4">School of Sovereign Arts</h4>
+<p class="text-on-primary-container/70 text-sm leading-relaxed mb-6">A conservatory for traditional craftsmanship reimagined through rapid-prototyping technology.</p>
+<a class="text-tertiary-fixed-dim font-label text-[10px] uppercase tracking-widest flex items-center gap-2 group" href="contact.html#inquiry-form">
+                            Explore Department <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_right_alt</span>
+</a>
+</div>
+<div class="border-l border-on-primary-container/20 pl-8 py-4">
+<h4 class="font-serif text-2xl mb-4">Academy of Juridical Science</h4>
+<p class="text-on-primary-container/70 text-sm leading-relaxed mb-6">Defining the rule of law in stateless territories and decentralized autonomous networks.</p>
+<a class="text-tertiary-fixed-dim font-label text-[10px] uppercase tracking-widest flex items-center gap-2 group" href="contact.html#inquiry-form">
+                            Explore Department <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_right_alt</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Decorative Large Serif Letter -->
+<span class="absolute -bottom-24 -right-12 text-[30rem] font-serif font-black opacity-5 text-on-primary select-none">C</span>
+</section>
+<!-- Curriculum & Support (Info Heavy) -->
+<section class="px-12 md:px-24 py-32 bg-surface" id="curriculum">
+<div class="max-w-4xl mx-auto">
+<div class="mb-24 text-center">
+<span class="font-label text-xs uppercase tracking-widest text-outline mb-4 block">The Pedagogy</span>
+<h2 class="font-headline text-4xl text-primary mb-6">A Curriculum Built for Longevity</h2>
+<div class="h-px w-24 bg-tertiary-fixed-dim mx-auto"></div>
+</div>
+<div class="space-y-16">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="md:col-span-1">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-4xl mb-4" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+<h5 class="font-serif text-xl mb-2">The Archive Access</h5>
+</div>
+<div class="md:col-span-2 text-secondary leading-relaxed">
+                            Students gain unrestricted access to the Digital Chancellor’s vault—a curated repository of rare manuscripts, data sets from the Global North/South projects, and proprietary research algorithms.
+                        </div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="md:col-span-1">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-4xl mb-4" style="font-variation-settings: 'FILL' 1;">diversity_3</span>
+<h5 class="font-serif text-xl mb-2">Mentorship Circle</h5>
+</div>
+<div class="md:col-span-2 text-secondary leading-relaxed">
+                            Every fellow is paired with two mentors: a Senior Academic Lead for theoretical grounding and a Distinguished Practitioner for real-world strategic application. 1:1 sessions are mandatory and architectural.
+                        </div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="md:col-span-1">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-4xl mb-4" style="font-variation-settings: 'FILL' 1;">hub</span>
+<h5 class="font-serif text-xl mb-2">The Cross-Lab Model</h5>
+</div>
+<div class="md:col-span-2 text-secondary leading-relaxed">
+                            25% of all program hours are spent in 'Cross-Labs', where computer scientists collaborate with theologians or economists work alongside biologists to solve multidisciplinary friction points.
+                        </div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="mb-32 px-12 md:px-24">
+<div class="bg-surface-container border border-outline-variant/30 p-16 text-center ink-grain">
+<h2 class="font-headline text-5xl text-primary mb-8 max-w-2xl mx-auto">Are you ready to redefine your contribution?</h2>
+<p class="font-serif italic text-xl text-secondary mb-12">Applications for the Class of 2025 are now being reviewed on a rolling basis.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-primary text-on-primary px-12 py-4 font-label tracking-widest uppercase legacy-bevel hover:px-14 transition-all duration-300" data-link="admissions.html" type="button">Begin Your Application</button>
+<button class="bg-transparent border border-outline px-12 py-4 font-label tracking-widest uppercase hover:bg-surface-container-highest transition-all duration-300" data-link="admissions.html" type="button">Download Prospectus</button>
+</div>
+<p class="mt-8 text-xs text-outline font-label uppercase tracking-tighter">Deadline for Early Decision: November 14th</p>
+</div>
+</section>
+</main>
+<!-- Shared Component: Footer -->
+
+<footer class="bg-blue-950 dark:bg-black w-full relative mt-auto">
+<div class="max-w-[1600px] mx-auto px-5 sm:px-8 md:px-12 lg:px-24 py-16 md:py-20">
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-12 border-b border-white/10 pb-12 md:pb-14">
+<div>
+<div class="font-serif text-3xl font-black text-amber-400 mb-5">The Chancellor</div>
+<p class="text-slate-300 leading-relaxed max-w-sm">A cohesive demo campus website connecting admissions, academics, campus life, faculty, news, and inquiry journeys.</p>
+<div class="flex gap-4 mt-6">
+<a aria-label="Home" class="inline-flex items-center justify-center w-10 h-10 border border-white/10 text-amber-400 hover:border-amber-400/60 transition-colors" href="index.html"><span class="material-symbols-outlined text-[20px]">public</span></a>
+<a aria-label="Programs" class="inline-flex items-center justify-center w-10 h-10 border border-white/10 text-amber-400 hover:border-amber-400/60 transition-colors" href="programs.html"><span class="material-symbols-outlined text-[20px]">school</span></a>
+<a aria-label="Gallery" class="inline-flex items-center justify-center w-10 h-10 border border-white/10 text-amber-400 hover:border-amber-400/60 transition-colors" href="gallery.html"><span class="material-symbols-outlined text-[20px]">photo_library</span></a>
+</div>
+</div>
+<div>
+<h3 class="text-amber-400 font-bold uppercase tracking-[0.22em] text-xs mb-5">Explore</h3>
+<ul class="space-y-3 text-slate-300">
+<li><a class="hover:text-white transition-colors" href="about.html">About the institution</a></li>
+<li><a class="hover:text-white transition-colors" href="admissions.html">Admissions</a></li>
+<li><a class="hover:text-white transition-colors" href="programs.html">Academic programs</a></li>
+<li><a class="hover:text-white transition-colors" href="cs-engineering.html">CS &amp; Engineering detail</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-amber-400 font-bold uppercase tracking-[0.22em] text-xs mb-5">Campus</h3>
+<ul class="space-y-3 text-slate-300">
+<li><a class="hover:text-white transition-colors" href="campus-life.html">Campus life</a></li>
+<li><a class="hover:text-white transition-colors" href="faculty.html">Faculty</a></li>
+<li><a class="hover:text-white transition-colors" href="events-news.html">Events &amp; news</a></li>
+<li><a class="hover:text-white transition-colors" href="contact.html">Visit &amp; contact</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-amber-400 font-bold uppercase tracking-[0.22em] text-xs mb-5">Stay connected</h3>
+<p class="text-slate-300 text-sm leading-relaxed mb-4">This demo includes a front-end-only newsletter interaction.</p>
+<form class="site-newsletter-form flex flex-col sm:flex-row gap-3">
+<input class="min-w-0 flex-1 bg-white/5 border border-white/10 text-white placeholder:text-slate-500 px-4 py-3 focus:outline-none focus:ring-1 focus:ring-amber-500" placeholder="Email address" required="" type="email"/>
+<button class="bg-amber-400 text-blue-950 px-5 py-3 font-bold uppercase text-xs tracking-[0.18em]" type="submit">Join</button>
+</form>
+<p class="text-slate-500 text-xs mt-5">© 2026 The Digital Chancellor. Demo project.</p>
+</div>
+</div>
+</div>
+</footer>
+
+</body></html>
